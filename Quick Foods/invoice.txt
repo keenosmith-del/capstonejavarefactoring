@@ -1,0 +1,18 @@
+Order number: 1234
+Customer: jill jack
+Email: test@gmail.com
+Phone number: 123456789
+Location: cape town
+
+You have ordered the following from aesops pizza in cape town:
+1 x peperoni pizza (R78,00)
+2 x hawaiian pizza (R82,00)
+
+Special instructions: no tomato
+
+Total: R242,00
+
+Miranda Metcalfe is nearest to the restaurant. They will be delivering your order to you at:
+12 cherry road plumstead
+
+If you need to contact the restaurant, their number is 0215551213.
